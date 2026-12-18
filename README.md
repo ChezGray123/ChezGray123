@@ -2,13 +2,13 @@
 
 Engineering manager at [CV-Library](https://www.cv-library.co.uk), one of the UK's biggest job boards, and our US sister site Resume-Library. I lead Core Services and I'm responsible for delivering all the core backend experiences behind our candidate and recruiter platforms: job search, applications, candidate data and the partner integrations that feed them.
 
-## What I do
+## 🧭 What I do
 
 Most of my job is people: hiring, 1:1s, growing engineers into seniors and seniors into leads, and making sure the team knows what we're building and why. I manage between 10 and 20 engineers, all reporting directly to me. The rest is making delivery predictable across both platforms. That means clear tickets, small PRs, releases with a backout plan, and sprint updates that tell the business what actually shipped.
 
 I still stay close to the code. I review PRs, write the occasional Go fix and care a lot about observability, because a team that can see what production is doing makes better decisions and has calmer on-call shifts.
 
-## Engineering principles
+## 📐 Engineering principles
 
 These are the standards I hold myself to and coach my teams on:
 
@@ -17,23 +17,23 @@ These are the standards I hold myself to and coach my teams on:
 - **SOLID code.** Classes with one job, small interfaces, and dependencies on abstractions instead of concrete implementations, so a change in one place stays in one place.
 - **Clean architecture and DDD.** The domain sits at the centre and knows nothing about frameworks, databases or HTTP. The code uses the business's own language, so engineers and the rest of the company mean the same thing when they say "application" or "candidate".
 
-## Things I care about as a manager
+## 🤝 Things I care about as a manager
 
 - Testing evidence in the PR, so reviewers can see that it works
 - Writing things down: tickets, specs and runbooks that someone new could pick up
 - Removing toil. Lately that means building AI tooling (Claude Code skills for code review, ticket writing and sprint reporting) so the team spends its time on the interesting problems
 
-## Background
+## 🎓 Background
 
 I joined CV-Library in 2020 as a junior PHP developer and worked up through mid-level and senior engineer to technical lead in 2022, then engineering manager in 2025. Before CV-Library I was a junior software engineer at ICRTouch.
 
 I started out teaching. I spent several years teaching computer science and IT, as a college lecturer at Strode College and then as a computer science teacher at The Blue School in Wells. A lot of that carries over into managing engineers.
 
-## Tech my team works with
+## 💻 Tech my team works with
 
 Go · PHP · Symfony · Docker · AWS · GitHub Actions · Coralogix · OpenAPI
 
-## Get in touch
+## 📫 Get in touch
 
 - [LinkedIn](https://www.linkedin.com/in/ch%C3%A9z-gray/)
 
