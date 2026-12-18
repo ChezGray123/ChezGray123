@@ -29,9 +29,14 @@ I joined CV-Library in 2020 as a junior PHP developer and worked up through mid-
 
 I started out teaching. I spent several years teaching computer science and IT, as a college lecturer at Strode College and then as a computer science teacher at The Blue School in Wells. A lot of that carries over into managing engineers.
 
-## 💻 Tech my team works with
+## 💻 Tech I work with
 
-Go · PHP · Symfony · Docker · AWS · GitHub Actions · Coralogix · OpenAPI
+- Languages: Go · PHP · Perl
+- PHP frameworks: Symfony
+- Cloud and infrastructure: AWS · Kubernetes · DevSpace · Docker
+- Observability: Coralogix
+- APIs: OpenAPI
+- Source control and CI: GitHub · GitHub Actions · Bitbucket
 
 ## 📫 Get in touch
 
