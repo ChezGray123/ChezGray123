@@ -4,7 +4,7 @@ Engineering manager at [CV-Library](https://www.cv-library.co.uk), one of the UK
 
 ## 🧭 What I do
 
-Most of my job is people: hiring, 1:1s, growing engineers into seniors and seniors into leads, and making sure the team knows what we're building and why. I manage between 10 and 20 engineers, all reporting directly to me. The rest is making delivery predictable across both platforms. That means clear tickets, small PRs, releases with a backout plan, and sprint updates that tell the business what actually shipped.
+My job is split between people and delivery. On the people side, I manage between 10 and 20 engineers, all reporting directly to me. That means hiring, 1:1s, growing engineers into seniors and seniors into leads, and making sure the team knows what we're building and why. On the delivery side, I make sure work ships predictably across both platforms: clear tickets, small PRs, releases with a backout plan, and sprint updates that tell the business what actually shipped.
 
 I'm very hands on. I still pick up tickets and take them all the way from requirements to a reviewed PR, mostly in Go and PHP, and I review a lot of my team's code. Before we build anything significant I'm in the implementation planning, working through solutions with architects and senior engineers from across the business: how the pieces fit together, what the API contract looks like, and what could go wrong. I write that up so the team can pick it up and run with it.
 
