@@ -1,6 +1,6 @@
 # Hi, I'm Chéz 👩☕
 
-Engineering manager at [CV-Library](https://www.cv-library.co.uk), one of the UK's biggest job boards, and our US sister site Resume-Library. I lead Core Services and I'm responsible for delivering all the core backend experiences behind our candidate and recruiter platforms: job search, applications, candidate data and the partner integrations that feed them.
+Engineering manager at [CV-Library](https://www.cv-library.co.uk), one of the UK's biggest job boards, and our US sister site [Resume-Library](https://www.resume-library.com). I lead Core Services and I'm responsible for delivering all the core backend experiences behind our candidate and recruiter platforms: job search, applications, candidate data and the partner integrations that feed them.
 
 ## 🧭 What I do
 
