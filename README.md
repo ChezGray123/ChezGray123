@@ -20,7 +20,8 @@ These are the standards I hold myself to and coach my teams on:
 ## 🤝 Things I care about as a manager
 
 - Testing evidence in the PR, so reviewers can see that it works
-- Writing things down: tickets, specs and runbooks that someone new could pick up
+- Tickets written for humans first and AI second. A ticket should make sense to the engineer picking it up, the tester and the product owner. If it's clear to them, an AI agent can work from it too
+- Writing things down: specs and runbooks that someone new could pick up
 - Removing toil. Lately that means building AI tooling (Claude Code skills for code review, ticket writing and sprint reporting) so the team spends its time on the interesting problems
 
 ## 🎓 Background
