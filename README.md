@@ -8,9 +8,17 @@ Most of my job is people: hiring, 1:1s, growing engineers into seniors and senio
 
 I still stay close to the code. I review PRs, write the occasional Go fix and care a lot about observability, because a team that can see what production is doing makes better decisions and has calmer on-call shifts.
 
+## Engineering principles
+
+These are the standards I hold myself to and coach my teams on:
+
+- **Smallest possible deliverables.** Every ticket and PR should ship something useful on its own. We release often, reviews stay quick, and a bad change is easy to find and roll back.
+- **Tests first.** New behaviour starts with a failing test. Writing the test first keeps the design simple and puts coverage on the business logic that matters.
+- **SOLID code.** Classes with one job, small interfaces, and dependencies on abstractions instead of concrete implementations, so a change in one place stays in one place.
+- **Clean architecture and DDD.** The domain sits at the centre and knows nothing about frameworks, databases or HTTP. The code uses the business's own language, so engineers and the rest of the company mean the same thing when they say "application" or "candidate".
+
 ## Things I care about as a manager
 
-- Small, reviewable changes over big-bang releases
 - Testing evidence in the PR, so reviewers can see that it works
 - Writing things down: tickets, specs and runbooks that someone new could pick up
 - Removing toil. Lately that means building AI tooling (Claude Code skills for code review, ticket writing and sprint reporting) so the team spends its time on the interesting problems
