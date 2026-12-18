@@ -8,6 +8,12 @@ Most of my job is people: hiring, 1:1s, growing engineers into seniors and senio
 
 I still stay close to the code. I review PRs, write the occasional Go fix and care a lot about observability, because a team that can see what production is doing makes better decisions and has calmer on-call shifts.
 
+## 🌱 How I lead people
+
+- **Mentoring and growing engineers.** I've made the climb from junior developer to engineering manager at the same company, so I know what each step takes. I help engineers see the next step and give them the room and support to get there.
+- **Shifting left.** Engineers own implementation planning up front: they break down the work, agree the approach and raise risks before any code is written. Problems get caught at the cheapest point, and the people closest to the code make the technical decisions.
+- **Ownership over instruction.** I'd rather set clear goals and standards and let the team decide how to meet them than hand out tasks.
+
 ## 📐 Engineering principles
 
 These are the standards I hold myself to and coach my teams on:
