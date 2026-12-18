@@ -30,6 +30,11 @@ These are the standards I hold myself to and coach my teams on:
 - Writing things down: specs and runbooks that someone new could pick up
 - Removing toil. Lately that means building AI tooling (Claude Code skills for code review, ticket writing and sprint reporting) so the team spends its time on the interesting problems
 
+## 🏆 Awards and recognition
+
+- Finalist for Rising Star in Tech (Under 35) at The Business Magazine's tech awards in 2024 and 2025, including the 2025 Thames Valley Tech & Innovation Awards and the 2025 South Coast Tech & Innovation Awards
+- Accepted Tech Company of the Year on behalf of the CV-Library team at the South Coast Tech awards in 2025
+
 ## 🎓 Background
 
 I joined CV-Library in 2020 as a junior PHP developer and worked up through mid-level and senior engineer to technical lead in 2022, then engineering manager in 2025. Before CV-Library I was a junior software engineer at ICRTouch.
